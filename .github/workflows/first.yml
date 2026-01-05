@@ -8,6 +8,9 @@ jobs:
             - name: welcome message
               run: echo "Hello all"
 
+            - name: git checkout repo
+              uses: actions/checkout@v4
+
             - name: list_files
               run: ls
 
